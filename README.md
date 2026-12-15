@@ -18,7 +18,7 @@
   - [“源规律”开源公益课程](https://www.bilibili.com/video/BV1Ch411K7ZD/)。
   - [“开源”是什么？“码”上有答案！（第一期）](https://www.bilibili.com/video/BV1E64y1W7vb)
 - [Github: intro to open source](https://education.github.com/experiences/intro_to_open_source)
-- [Gitee 开源指南]([https://oschina.gitee.io/opensource-guide/](https://gitee.com/oschina/gitee-opensource-guide)) - 开源社区的指导手册
+- [Gitee 开源指南](https://gitee.com/oschina/gitee-opensource-guide) - 开源社区的指导手册
 - [The Open Source Way](https://www.theopensourceway.org/) - 红帽开源实践指南（英文）
 - [Open Source Guides](https://opensource.guide/) - GitHub 开源指南（中英文）
 - [Apache 之道](https://www.apache.org/theapacheway/) - Apache 软件基金会文化与实践
@@ -28,6 +28,40 @@
 - [TODO Group](https://todogroup.org/guides/) - 企业开源最佳实践指南
 - [开源软件供应链点亮计划](https://summer-ospp.ac.cn/) - 暑期开源活动学习资源
 - [GSoC 分析](https://github.com/erdengk/gsoc-analyse): Google Summer of Code 相关数据分析与科普
+
+#### 高校与基金会的开源课程
+
+- [北京大学《开源软件开发/技术》课程 (OSSDevelopment)](https://github.com/osslab-pku/OSSDevelopment) - 北大信科课程材料，以学生向真实开源项目做贡献为主线
+- [A Beginner's Guide to Open Source Software Development (LFD102)](https://training.linuxfoundation.org/training/beginner-guide-to-oss-development-lfd102/) - Linux 基金会免费入门课
+- [Linux Foundation 完整课程目录](https://training.linuxfoundation.org/full-catalog/) - 包含开源许可证、开发伦理和内核开发等课程
+- [OpenSSF 安全课程](https://openssf.org/training/) - 开源安全基金会的免费课程
+- [TODO Group OSPO 101 / OSPO Career Path](https://github.com/todogroup/ospo-career-path) - 模块化的开源项目办公室培训材料；[课程说明](https://todogroup.org/resources/training/)
+- [UC Santa Cruz OSPO：Open Source Education](https://ospo.ucsc.edu/education) - 高校 OSPO 开设的开源课程与研讨
+- 开放原子“校源行” - 开放原子开源基金会走进高校的开源教育系列活动
+
+#### 许可证、治理与度量
+
+- [Open Source Initiative (OSI)](https://opensource.org/) - [开源定义 OSD](https://opensource.org/osd)、[已批准许可证列表](https://opensource.org/licenses)、[开源 AI 定义](https://opensource.org/ai)
+- [Choose a License](https://choosealicense.com/) - GitHub 维护的许可证选择指南
+- [SPDX License List](https://spdx.org/licenses/) - 许可证标准标识符列表
+- [木兰宽松许可证第 2 版 (MulanPSL-2.0)](https://opensource.org/license/mulanpsl-2-0) - 中英双语许可证
+- [GNU 哲学](https://www.gnu.org/philosophy/philosophy.zh-cn.html) - 自由软件运动的理念与文章（中文）
+- [Copyleft and the GNU GPL: A Comprehensive Tutorial and Guide](https://copyleft.org/guide/) - GPL 与 Copyleft 合规教程
+- [CHAOSS](https://chaoss.community/) - 开源社区健康度量指标与实践指南
+- [OpenChain](https://www.openchainproject.org/) - 开源合规标准及配套培训材料
+- [InnerSource Commons](https://innersourcecommons.org/) - 内源学习路径与[模式手册](https://patterns.innersourcecommons.org/)
+- [Google Open Source 文档](https://opensource.google/documentation/reference) - 开源项目发布、使用和发展的流程文档
+- [CNCF Contributors](https://contribute.cncf.io/) - 面向贡献者与维护者的指南
+
+#### 第一次贡献
+
+- [First Contributions](https://github.com/firstcontributions/first-contributions) - 手把手完成第一个 Pull Request（含中文翻译）
+- [How to Contribute to Open Source](https://github.com/freeCodeCamp/how-to-contribute-to-open-source) - freeCodeCamp 新手贡献指南
+- [Awesome for Beginners](https://github.com/MunGell/awesome-for-beginners) - 按编程语言整理的新手友好项目
+- [Up For Grabs](https://up-for-grabs.net/) / [Good First Issue](https://goodfirstissue.dev/) - 聚合带新手标签的 issue
+- [GitHub Skills](https://skills.github.com/) - GitHub 官方交互式课程
+- [Learn Git Branching](https://learngitbranching.js.org/?locale=zh_CN) - 可视化、交互式学 Git（中文）
+- [HelloGitHub](https://github.com/521xueweihan/HelloGitHub) - 每月分享有趣、入门级的开源项目
 
 
 ### 公开课（CS）
@@ -54,8 +88,65 @@
 - [The Odin Project](https://www.theodinproject.com/) - 全栈 Web 开发免费课程
 - [Khan Academy - Computing](https://www.khanacademy.org/computing) - 可汗学院计算机课程
 - [Google Tech Dev Guide](https://techdevguide.withgoogle.com/) - Google 技术开发指南
+- [MIT The Missing Semester of Your CS Education](https://missing.csail.mit.edu/) - 命令行、编辑器、Git、调试等工具课（[中文版](https://missing-semester-cn.github.io/)）
+- [MIT 6.5840 Distributed Systems](https://pdos.csail.mit.edu/6.824/) - 分布式系统课程，实验用 Go 实现 Raft
+- [CMU 15-445/645 Database Systems](https://15445.courses.cs.cmu.edu/) - 数据库系统课程
+- [中科大 Linux 101](https://101.lug.ustc.edu.cn/) - USTC LUG 编写的 Linux 零基础在线讲义
+- [rCore-Tutorial-Book 第三版](https://rcore-os.cn/rCore-Tutorial-Book-v3/) - 用 Rust 从零编写 RISC-V 类 Unix 内核
+- [PingCAP Talent Plan](https://github.com/pingcap/talent-plan) - 分布式系统与数据库方向的开源训练课程
 
+### 公开课（AI / 大模型）
 
+#### 课程
+
+- [李宏毅（台大）机器学习 / 生成式 AI 系列课程](https://speech.ee.ntu.edu.tw/~hylee/index.php) - 历年课程视频、讲义与作业
+- [动手学深度学习](https://zh.d2l.ai/) - 交互式开源教材，[源码](https://github.com/d2l-ai/d2l-zh)
+- [Hugging Face Learn](https://huggingface.co/learn) - LLM、Agents、MCP、Deep RL、Robotics 等课程
+- [fast.ai Practical Deep Learning for Coders](https://course.fast.ai/) - 实战深度学习课
+- [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) - 从反向传播到 GPT 的视频课，[代码](https://github.com/karpathy/nn-zero-to-hero)
+- [Stanford CS336: Language Modeling from Scratch](https://cs336.stanford.edu/) - 从零实现语言模型
+- [Stanford CS224N](https://web.stanford.edu/class/cs224n/) / [CS231n](https://cs231n.stanford.edu/) - 自然语言处理 / 计算机视觉课程
+- [UC Berkeley Agentic AI MOOC](https://agenticai-learning.org/f25) - LLM Agents 公开课
+- [MIT 6.S191 Introduction to Deep Learning](https://introtodeeplearning.com/) - 深度学习入门短课
+- [DeepLearning.AI Short Courses](https://www.deeplearning.ai/short-courses/) - 系列短课
+- [Google 机器学习速成课程](https://developers.google.com/machine-learning/crash-course?hl=zh-cn) - 中文界面
+- [3Blue1Brown：神经网络](https://www.3blue1brown.com/topics/neural-networks) - 可视化讲解神经网络与 Transformer
+
+#### 开源教程与课程仓库
+
+- Datawhale 开源教程：[happy-llm](https://github.com/datawhalechina/happy-llm)、[llm-universe](https://github.com/datawhalechina/llm-universe)、[self-llm](https://github.com/datawhalechina/self-llm)、[hello-agents](https://github.com/datawhalechina/hello-agents)、[leedl-tutorial](https://github.com/datawhalechina/leedl-tutorial)
+- 微软开源课程：[Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners)、[AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners)、[ML for Beginners](https://github.com/microsoft/ML-For-Beginners)、[MCP for Beginners](https://github.com/microsoft/mcp-for-beginners)
+- [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) - 《Build a Large Language Model (From Scratch)》配套代码
+- [LLM Course](https://github.com/mlabonne/llm-course) - LLM 学习路线与 Colab 笔记本
+- [动手学大模型 Dive into LLMs](https://github.com/Lordog/dive-into-llms) - 大模型编程实践教程
+- [llm-action](https://github.com/liguodongiot/llm-action) - 大模型训练、微调、推理、部署实战笔记
+- [李沐论文精读](https://github.com/mli/paper-reading) - AI 论文精读视频索引
+- [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) - 提示工程指南（有中文版）
+- [OpenAI Cookbook](https://github.com/openai/openai-cookbook) / [Anthropic Courses](https://github.com/anthropics/courses) - 官方示例与教程
+
+#### AI 系统与基础设施
+
+- [AI 系统 (AISystem)](https://github.com/Infrasys-AI/AISystem) - AI 芯片、编译器、推理引擎和框架课程，[文字版](https://infrasys-ai.github.io/aisystem-docs/)
+- [微软 AI-System](https://github.com/microsoft/AI-System) - 微软亚洲研究院《人工智能系统》课程与实验
+- [CMU 10-414/714 Deep Learning Systems](https://dlsyscourse.org/) - 从零实现深度学习框架
+- [MIT 6.5940 EfficientML](https://efficientml.ai/) - 高效深度学习
+- [UC Berkeley Scalable AI](https://scalable-ai.eecs.berkeley.edu/) - 大规模 AI 工程课程
+- [Machine Learning Engineering Open Book](https://github.com/stas00/ml-engineering) - 大模型训练与推理的工程经验
+- [AI-Infra Landscape & Learning Path](https://github.com/pacoxu/AI-Infra) - Kubernetes / 云原生方向的 AI 基础设施全景图与学习路径
+
+### 云原生与 Kubernetes
+
+- [CNCF × Alibaba 云原生技术公开课](https://developer.aliyun.com/learning/roadmap/cloudnative) - 中文云原生课程
+- [Introduction to Kubernetes (LFS158)](https://training.linuxfoundation.org/training/introduction-to-kubernetes/) - Linux 基金会免费入门课
+- [Kubernetes 官方教程](https://kubernetes.io/zh-cn/docs/tutorials/) - 官方文档中文版教程
+- [Kubernetes the Hard Way](https://github.com/kelseyhightower/kubernetes-the-hard-way) - 手工搭建集群
+- [Kubernetes Contributor Guide](https://www.kubernetes.dev/docs/guide/) - 贡献者入门；配套 [kubernetes/community](https://github.com/kubernetes/community) 与 [contributor-playground](https://github.com/kubernetes-sigs/contributor-playground)
+- [CNCF Zero to Merge](https://github.com/cncf/zero-to-merge) - CNCF 项目贡献入门训练营
+- [CNCF Glossary](https://glossary.cncf.io/zh-cn/) - 云原生词汇表（中文）
+- [CNCF Landscape](https://landscape.cncf.io/) - 云原生项目全景图
+- [CNCF Curriculum](https://github.com/cncf/curriculum) - CKA / CKAD / CKS 等认证考试大纲
+- [Killercoda](https://killercoda.com/) / [iximiuz Labs](https://labs.iximiuz.com/) - 浏览器里的 Kubernetes、容器和 Linux 实验环境
+- [CNCF Cloud Native AI White Paper](https://tag-runtime.cncf.io/wgs/cnaiwg/whitepapers/cloudnativeai/) - 云原生与 AI 结合的白皮书
 
 ### 开源书籍
 
