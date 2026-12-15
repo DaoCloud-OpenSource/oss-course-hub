@@ -160,6 +160,19 @@ https://osbook.club/ 整理的比较完整 https://github.com/oscar-open-source-
 - [The Cathedral and the Bazaar](http://www.catb.org/~esr/writings/cathedral-bazaar/) - Eric Raymond 经典著作
 - [Just for Fun: The Story of an Accidental Revolutionary](https://en.wikipedia.org/wiki/Just_for_Fun) - Linus Torvalds 自传
 - [Awesome CS Books](https://github.com/imarvinle/awesome-cs-books): 经典计算机书籍推荐
+- [Working in Public: The Making and Maintenance of Open Source Software](https://stripe.press/book/working-in-public) - 开源维护者与社区形态研究
+- [Roads and Bridges: The Unseen Labor Behind Our Digital Infrastructure](https://www.fordfoundation.org/work/learning/research-reports/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure/) - 关于开源数字基础设施维护与可持续性的报告
+- [Open Source Law, Policy and Practice（第 2 版）](https://library.oapen.org/handle/20.500.12657/59819) - 开源法律、政策与实践的开放获取书籍
+- [Open Sources: Voices from the Open Source Revolution](https://www.oreilly.com/openbook/opensources/book/) - 开源先驱文集，全文在线
+- [Free Software, Free Society](https://www.gnu.org/philosophy/fsfs/rms-essays.pdf) - Richard Stallman 文选（PDF）
+- [Free as in Freedom](https://www.oreilly.com/openbook/freedom/) - Richard Stallman 传记，全文在线
+- [Open Source Licensing: Software Freedom and Intellectual Property Law](https://www.rosenlaw.com/oslbook.htm) - Lawrence Rosen 著，全书 PDF 在线
+- [How Open Source Ate Software（第 2 版）](https://link.springer.com/book/10.1007/978-1-4842-6800-1) - 自由软件与开源商业模式
+- [The Open Organization](https://theopenorganization.org/) - 开放式组织系列图书与社区
+- [Open Advice](https://open-advice.org/) - 自由软件贡献者的经验分享
+- [开源社《开源书籍》](https://github.com/kaiyuanshe/oss-book) - 开源入门、治理、安全与法务风险
+- [TODO Group 开源阅读书单](https://todogroup.org/guides/open-source-reading-list/) / [Opensource.com eBooks](https://opensource.com/resources/ebooks) - 开源主题书单
+- [free-programming-books](https://github.com/EbookFoundation/free-programming-books) - 多语言免费编程书籍索引
 
 #### 技术与编程
 - [《深入理解计算机系统》(CSAPP)](http://csapp.cs.cmu.edu/) - 计算机系统经典教材
@@ -170,6 +183,7 @@ https://osbook.club/ 整理的比较完整 https://github.com/oscar-open-source-
 - [Go by Example](https://gobyexample.com/) - Go 语言实例教程
 - [The Linux Command Line](https://linuxcommand.org/tlcl.php) - Linux 命令行入门
 - [Linux From Scratch](https://www.linuxfromscratch.org/) - 从零构建 Linux 系统
+- [Hello 算法](https://github.com/krahets/hello-algo) - 动画图解的数据结构与算法入门书（中文）
 
 #### 在线图书平台
 - [Learn X in Y minutes](https://learnxinyminutes.com/) - 快速学习各种编程语言
@@ -204,6 +218,24 @@ https://osbook.club/ 整理的比较完整 https://github.com/oscar-open-source-
 - [开源社 (KAIYUANSHE)](https://kaiyuanshe.cn/) - 中国开源社区
 - [开放原子开源基金会](https://www.openatom.org/) - OpenAtom 开源基金会
 - [OSPO（开源项目办公室）资源](https://github.com/todogroup/awesome-ospo) - 企业开源办公室资源集合
+- [Free Software Foundation (FSF)](https://www.fsf.org/) - 自由软件基金会
+- [Software Freedom Conservancy](https://sfconservancy.org/) - 为自由软件项目提供法律与财务托管的非营利组织
+- [Eclipse Foundation](https://www.eclipse.org/) - Eclipse 基金会
+- [OpenInfra Foundation](https://openinfra.org/) - OpenStack、Kata Containers 等项目的基金会
+- [OpenSSF](https://openssf.org/) - 开源安全基金会
+- [LF AI & Data](https://lfaidata.foundation/) - AI 与数据开源项目基金会
+- [Hugging Face](https://huggingface.co/) / [魔搭 ModelScope](https://www.modelscope.cn/) - 开源模型与数据集社区
+- [AtomGit](https://atomgit.com/) / [GitCode](https://gitcode.com/) / [GitLink 确实开源](https://www.gitlink.org.cn/) - 国内代码托管与开源协作平台
+- [Codeberg](https://codeberg.org/) - 非营利组织运营的开源代码托管平台
+- [开源中国 OSCHINA](https://www.oschina.net/) - 中文开源资讯与社区
+- [openEuler](https://www.openeuler.org/) / [OpenHarmony](https://www.openharmony.cn/) / [龙蜥 OpenAnolis](https://openanolis.cn/) - 国内操作系统开源社区
+- 高校开源社团：[清华 TUNA](https://tuna.moe/)、[中科大 LUG](https://lug.ustc.edu.cn/) - 学生开源爱好者社团
+
+### 开源可持续与资助
+
+- [GitHub Sponsors](https://github.com/sponsors) / [Open Collective](https://opencollective.com/) - 面向维护者与开源项目的赞助平台
+- [Sovereign Tech Agency](https://www.sovereign.tech/) - 资助开源数字基础设施
+- [NLnet Foundation](https://nlnet.nl/) - 资助开源与开放互联网项目
 
 
 ## 其他推荐
@@ -215,16 +247,37 @@ https://osbook.club/ 整理的比较完整 https://github.com/oscar-open-source-
 - [Developer Roadmaps](https://roadmap.sh/) - 开发者技能路线图
 - [Awesome Lists](https://github.com/sindresorhus/awesome) - 各领域精选资源列表
 - [GitHub Trending](https://github.com/trending) - GitHub 热门项目
+- [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) - 通过从零重造技术来学习
+- [Project Based Learning](https://github.com/practical-tutorials/project-based-learning) - 按编程语言整理的项目式教程
+- [System Design Primer](https://github.com/donnemartin/system-design-primer) - 系统设计入门（有中文翻译）
+- [Coding Interview University](https://github.com/jwasham/coding-interview-university) - 软件工程师自学计划（有中文翻译）
 
 ### 年报与博客
 - 中国开源发展深度报告 2025: https://www.openatom.cn/deep-report/index/main/2025
 - 开源年报 2024: https://github.com/kaiyuanshe/2024-China-Open-Source-Report
+- [2025 中国开源年度报告](https://kaiyuanshe.github.io/2025-China-Open-Source-Report/) - 开源社年度报告，[仓库](https://github.com/kaiyuanshe/2025-China-Open-Source-Report)
+- [GitHub Octoverse](https://github.blog/news-insights/octoverse/) - GitHub 年度报告
+- [Linux Foundation Research](https://www.linuxfoundation.org/research) - 开源研究报告与调查
+- [The Value of Open Source Software](https://papers.ssrn.com/abstract=4693148) - 哈佛商学院开源软件价值研究
+- [OSI 2025 年度报告](https://opensource.org/blog/the-osi-2025-annual-report-is-now-available) - 开源促进会年度回顾
+- [CNCF Reports](https://www.cncf.io/reports/) - CNCF 年报、调查与项目报告
+- [Agentic AI Landscape / 大模型开源开发生态全景与趋势](https://github.com/antgroup/llm-oss-landscape) - 基于 OpenDigger / OpenRank 数据的全景图与报告
+- [OSS Insight](https://ossinsight.io/) - 基于 GitHub 事件数据的开源项目洞察工具
+- [OpenRank 开源排行榜](https://github.com/X-lab2017/open-leaderboard) - 企业、项目、开发者榜单
+- [Stack Overflow Developer Survey](https://survey.stackoverflow.co/) - 年度开发者调查
+- [Stanford AI Index](https://hai.stanford.edu/ai-index) - 斯坦福 AI 指数年度报告
 - [OpenDigger 开源生态数据平台](https://github.com/X-lab2017/open-digger) - 可辅助理解报告中的活跃度、贡献者与项目增长趋势
 - [OSS-Compass 社区中文博客](https://github.com/oss-compass/community-zh) - 包含开源生态观察与报告相关数据解读
 - 夜天之书： https://www.tisonkun.org/tags/%E5%BC%80%E6%BA%90/
 - [阮一峰的网络日志](https://www.ruanyifeng.com/blog/) - 技术博客
 - [酷壳 CoolShell](https://coolshell.cn/) - 陈皓技术博客
 - [王垠的博客](https://www.yinwang.org/) - 编程语言与思考
+- [科技爱好者周刊](https://github.com/ruanyf/weekly) - 阮一峰的科技周刊
+- [LWN.net](https://lwn.net/) - Linux 与自由软件社区的深度报道
+- [Kubernetes 博客](https://kubernetes.io/zh-cn/blog/) / [Kubernetes Contributors Blog](https://www.kubernetes.dev/blog/) - Kubernetes 版本与社区动态
+- [CNCF Blog](https://www.cncf.io/blog/) - 云原生社区与项目动态
+- [GitHub Blog · Open Source](https://github.blog/open-source/) - GitHub 官方博客的开源专栏
+- [Nadia Asparouhova](https://nadia.xyz/) - 关于开源与社区的文章
 
 ### 播客推荐
 - [开源面对面](https://github.com/opensource-f2f/episode)播客: https://osf2f.net/
@@ -232,6 +285,14 @@ https://osbook.club/ 整理的比较完整 https://github.com/oscar-open-source-
 - [代码之外](https://www.xiaoyuzhoufm.com/podcast/628c55f8f9e49aa239ce39e9) - 技术人的成长故事
 - [内核恐慌](https://panic.fm/) - 硬核技术播客
 - [捕蛇者说](https://pythonhunter.org/) - Python 开发者播客
+- [ALC Beijing Podcast](https://alc-beijing.github.io/alc-site/) - Apache 北京本地社区的中文访谈播客与文章
+- [津津乐道](https://dao.fm/) / [枫言枫语](https://fyfy.fm/) - 中文科技类播客
+- [The Changelog](https://changelog.com/podcast) - 开源主题英文播客
+- [Sustain](https://podcast.sustainoss.org/) - 聚焦开源社区健康与可持续性
+- [CHAOSScast](https://podcast.chaoss.community/) - 开源社区健康度量（已停更）
+- [Command Line Heroes](https://www.redhat.com/en/command-line-heroes) - 红帽出品的开源与计算机史播客
+- [Kubernetes Podcast from Google](https://kubernetespodcast.com/) - Kubernetes 与云原生新闻、访谈
+- [Open Source Security Podcast](https://opensourcesecurity.io/) - 开源安全话题
 
 ### 公众号推荐
 公众号推荐： CNCF、开源社 KAIYUANSHE、开放原子、开源之夏 OSPP、夜天之书、道客船长、开源之道、LFOSSA。
@@ -251,11 +312,19 @@ https://osbook.club/ 整理的比较完整 https://github.com/oscar-open-source-
 - Open Source Summit: https://events.linuxfoundation.org/open-source-summit-north-america 通常会有欧洲、北美、亚洲（日本、中国），每年多次。
 - KubeCon + CloudNativeCon: https://events.linuxfoundation.org/kubecon-cloudnativecon-china/ 通常会有欧洲、北美、亚洲（中国、日本、印度）。
 - [FOSDEM](https://fosdem.org/) - 欧洲最大的自由和开源软件开发者活动（比利时，每年2月）
-- [OSCON (O'Reilly Open Source Convention)](https://www.oreilly.com/conferences/) - O'Reilly 开源大会
+- [OSCON (O'Reilly Open Source Convention)](https://www.oreilly.com/conferences/) - O'Reilly 开源大会（已停办）
 - [Linux Plumbers Conference](https://www.linuxplumbersconf.org/) - Linux 内核与系统开发者大会
-- [ApacheCon](https://www.apachecon.com/) - Apache 软件基金会年度会议
+- [Community Over Code（原 ApacheCon）](https://communityovercode.org/) - Apache 软件基金会大会，另有[亚洲场](https://asia.communityovercode.org/)
 - [GitHub Universe](https://githubuniverse.com/) - GitHub 年度开发者大会
 - [All Things Open](https://allthingsopen.org/) - 北美开源技术大会
+- [Linux Foundation Events](https://events.linuxfoundation.org/) - 基金会各地区会议及项目峰会日历
+- [Kubernetes Community Days (KCD)](https://www.cncf.io/kcds/) - 各地社区自办的云原生大会
+- [Kubernetes Contributor / Maintainer Summit](https://www.kubernetes.dev/events/) - 贡献者与维护者峰会
+- [SCaLE](https://www.socallinuxexpo.org/) - 南加州 Linux 博览会
+- [FOSSASIA Summit](https://summit.fossasia.org/) - 亚洲开源技术峰会
+- [COSCUP](https://coscup.org/) - 开源人年会
+- [FOSS Backstage](https://foss-backstage.de/) - 聚焦开源治理、社区与合规的会议
+- [State of Open Con](https://stateofopencon.com/) - OpenUK 主办的英国开源大会
 
 ### 国内会议与活动
 - [中国开源年会 (COSCon)](https://kaiyuanshe.cn/conference/) - 开源社年度盛会
@@ -265,6 +334,12 @@ https://osbook.club/ 整理的比较完整 https://github.com/oscar-open-source-
 - [PyCon China](https://cn.pycon.org/) - Python 中国开发者大会
 - [GopherChina](https://gopherchina.org/) - Go 语言中国大会
 - [ArchSummit 全球架构师峰会](https://archsummit.infoq.cn/) - 架构师技术大会
+- [GOSIM 全球开源创新汇](https://gosim.org/) - 志愿者运营的全球开源技术大会
+- [GOTC 全球开源技术峰会](https://gotc.oschina.net/) - 开源中国等发起的开源技术峰会
+- [CCF 中国开源大会 (ChinaOSC)](https://chinaosc.ccf.org.cn/) - 中国计算机学会主办
+- 开放原子开源生态大会 - 开放原子开源基金会的年度大会
+- 开源中国开源世界高峰论坛 - 中国开源软件推进联盟主办
+- OSCAR 开源产业大会 - 中国通信标准化协会主办、中国信通院承办
 
 ### 开源贡献活动
 - [Google Summer of Code (GSoC)](https://summerofcode.withgoogle.com/) - Google 编程之夏（全球）
@@ -275,3 +350,14 @@ https://osbook.club/ 整理的比较完整 https://github.com/oscar-open-source-
 - [LFX Mentorship](https://lfx.linuxfoundation.org/tools/mentorship/) - Linux 基金会导师计划
 - [Hacktoberfest](https://hacktoberfest.com/) - 十月开源贡献节（DigitalOcean & GitHub）
 - [24 Pull Requests](https://24pullrequests.com/) - 12月开源贡献活动
+- [GLCC 开源夏令营](https://www.gitlink.org.cn/glcc) - CCF 主办的高校学生暑期开源实践
+- [开源操作系统训练营](https://opencamp.cn/os2edu) - 用 Rust 写操作系统内核
+- [一生一芯](https://ysyx.oscc.cc/) - 从零设计 RISC-V 处理器芯片
+- [腾讯犀牛鸟开源人才培养计划](https://github.com/Tencent/OpenSourceTalent) - 面向高校学生与开发者的开源课程与实战项目
+- [openEuler 开源实习](https://www.openeuler.org/zh/internship/) - 领取社区任务的线上实习
+- [PLCT 实验室实习生岗位](https://github.com/plctlab/weloveinterns) - RISC-V 生态方向的开源实习岗位
+- [开放原子大赛](https://competition.atomgit.com/) - 开放原子开源基金会主办的开源竞赛
+- [CNCF Mentoring](https://github.com/cncf/mentoring) - CNCF 参与的导师项目列表与历届数据
+- [Kubernetes Release Team Shadow](https://github.com/kubernetes/sig-release/blob/master/release-team/shadows.md) - 跟随发布团队学习
+- [Summer of Bitcoin](https://www.summerofbitcoin.org/) / [Season of KDE](https://season.kde.org/) / [Igalia Coding Experience](https://www.igalia.com/coding-experience/) - 社区与公司的导师和资助计划
+- [Open Source Friday](https://opensourcefriday.com/) - 鼓励每周五为开源做贡献
